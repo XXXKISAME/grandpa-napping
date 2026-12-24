@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/XXXKISAME/grandpa-napping/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/leaderboard)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401/XXXKISAME/grandpa-napping/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401)
+
 # Grandpa Napping Through His Own Birthday Surprise
 
 One-image entry for the make.fun bounty **"One Image Grandpa Napping Through His Own Birthday Surprise"**
