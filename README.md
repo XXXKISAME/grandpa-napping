@@ -1,0 +1,25 @@
+# Grandpa Napping Through His Own Birthday Surprise
+
+One-image entry for the make.fun bounty **"One Image Grandpa Napping Through His Own Birthday Surprise"**
+(slug: `u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401`, $2 / 3 winners, deadline 2026-12-26T08:05Z).
+
+## The image
+
+`grandpa-napping-birthday-surprise.webp`
+
+Grandpa is fast asleep in his favorite leather armchair, party hat crooked on his head,
+while the whole family — cake with lit candles, balloons, party hats all round — is frozen
+mid-surprise, every one of them shushing each other so they don't wake him.
+The joke reads in a single glance: the birthday boy is the only one not at his party.
+Warm, funny, and no text anywhere in the image.
+
+## How it was made
+
+Generated with an AI image-generation tool from a text prompt describing the scene
+(sleeping grandpa in his armchair, family frozen between shouting "surprise!" and
+tiptoeing quietly, cake / balloons / party hats, no text), then visually checked
+before delivery.
+
+## Status
+
+Prepared locally for review. Not submitted; no entry fee paid.
