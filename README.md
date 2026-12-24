@@ -9,7 +9,7 @@ One-image entry for the make.fun bounty **"One Image Grandpa Napping Through His
 
 ## The image
 
-`grandpa-napping-birthday-surprise.webp`
+`grandpa-napping-birthday-surprise.jpg`
 
 Grandpa is fast asleep in his favorite leather armchair, party hat crooked on his head,
 while the whole family — cake with lit candles, balloons, party hats all round — is frozen
@@ -26,4 +26,4 @@ before delivery.
 
 ## Status
 
-Prepared locally for review. Not submitted; no entry fee paid.
+main.ts copies the bundled JPEG (1024x683, under 1 MiB) to /output/entry.png.
